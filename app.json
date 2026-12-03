@@ -246,8 +246,8 @@
       {
         "id": "vilnius-pulse",
         "label": "Vilniaus statybos, palyginimas ir projekto istorija",
-        "bundlePath": "./runtime/behaviors/vilnius-pulse-c0a0aea1a9bc09c7.js",
-        "sourceSha256": "c0a0aea1a9bc09c7bff6c64120dd7d596dc5511fd5caa950006d35fa32a8fb46",
+        "bundlePath": "./runtime/behaviors/vilnius-pulse-45accee318b6b606.js",
+        "sourceSha256": "45accee318b6b606ca000ee8aaa8af7b98e7cb764e27e8374df6c9bf67011d6a",
         "modulePaths": [
           "esri/Graphic",
           "esri/geometry/operators/intersectsOperator",
@@ -280,7 +280,7 @@
             "actionId": "pulse-map-district"
           }
         ],
-        "installedAt": "2026-12-03T16:15:38.834Z"
+        "installedAt": "2026-12-03T16:40:39.831Z"
       }
     ]
   },
