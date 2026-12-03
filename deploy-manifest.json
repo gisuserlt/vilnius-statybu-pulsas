@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-12-03T12:31:05.856Z",
+  "title": "Vilnius • Statybų pulsas",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-03T11-08-25-764576f3-c059-4467-b95b-c3a09fa93e53/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://hb.maps.arcgis.com",
+  "appId": "008v0hAXwOYT8Zm3",
+  "deploymentUrl": "https://gisuserlt.github.io/vilnius-statybu-pulsas/"
+}

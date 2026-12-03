@@ -1,0 +1,1 @@
+export default function install(app){const previous=app.view.popupEnabled;app.view.closePopup();app.view.popupEnabled=false;app.onCleanup(()=>{app.view.popupEnabled=previous;});}

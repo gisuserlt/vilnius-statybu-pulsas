@@ -1,0 +1,266 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-03T11:08:25.593Z",
+  "item": {
+    "title": "Vilnius • Statybų pulsas",
+    "subtitle": "2015–2026 · Statybos, seniūnijų palyginimas ir projektų dokumentai"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "dashboard",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "charter",
+        "name": "Charter",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "87896dc5decb0d5474716a44ea02076e68cf7e22b6e26a9ec0adc21fd7fde653",
+        "guidance": "# Charter\n\n## Overview\n\nFor public bodies and the people they serve: agencies, councils, permits, zoning, public facilities, safety and elections. The reader expects to trust what the page says and to find the rule or the office that applies. Official without being stiff: plain language, clear structure, one blue.\n\n## Colors\n\nWhite surfaces on a cool grey page with a single civic blue for actions, links and the selected feature. The header is a dark navy band in light mode and a blue band in dark mode. Blue is the only brand color; status colors mark what is closed, pending or approved.\n\n## Typography\n\nOne plain system sans in regular and semibold, at a compact size. Titles are sentence case. Use the names the public uses for a place and the names the agency uses for a status, and say which office is responsible. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a docked panel that leads with the district or service selector and follows with the applicable records.\n\n## Elevation & Depth\n\nFlat. Panels are cut from the page by a hairline; floating panels are opaque with no blur, so nothing behind them distracts from an official statement.\n\n## Shapes\n\nSmall, even corners on controls and blocks. Chips stay fully round.\n\n## Components\n\n- **KPI:** totals the public asks for, each with its date: open permits, facilities within reach, cases this month.\n- **List:** sites, cases or offices, with the address or the status as the subtitle.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA light gray or streets basemap keeps boundaries and facilities legible. Draw districts with outlines rather than heavy fills, and label what a symbol is in a short `legend`.\n\n## Do's and Don'ts\n\n- Do date every figure and name its source.\n- Do keep one primary action per panel.\n- Don't use blue for decoration.\n- Don't abbreviate an agency or a status the public would not know.",
+        "tokens": {
+          "light": {
+            "background": "#eff3f8",
+            "surface": "#ffffff",
+            "surfaceRaised": "#e3e8ef",
+            "foreground": "#111825",
+            "foregroundMuted": "#4d5562",
+            "border": "#c2c8cf",
+            "accent": "#0462d3",
+            "accentHover": "#0456ba",
+            "accentActive": "#034aa0",
+            "accentLabel": "#f8fbfe",
+            "chrome": "#121823",
+            "chromeText": "#e3e8ee",
+            "chromeAccent": "#75b4ff"
+          },
+          "dark": {
+            "background": "#0b0f17",
+            "surface": "#121823",
+            "surfaceRaised": "#1e2532",
+            "foreground": "#e3e8ee",
+            "foregroundMuted": "#939ca9",
+            "border": "#2d3645",
+            "accent": "#75b4ff",
+            "accentHover": "#86bdff",
+            "accentActive": "#96c6ff",
+            "accentLabel": "#0b1220",
+            "chrome": "#0040bb",
+            "chromeText": "#f8fbfe"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 13,
+            "headingSize": 15,
+            "titleSize": 24,
+            "lineHeight": 1.45,
+            "titleWeight": 600,
+            "titleLetterSpacing": -0.02
+          },
+          "spacing": {
+            "gap": 10,
+            "padding": 16
+          },
+          "radius": 6,
+          "overlay": {
+            "opacity": 0.97,
+            "blur": 0
+          },
+          "chart": {
+            "light": [
+              "#0462d3",
+              "#b18406",
+              "#350d5d",
+              "#6b7f09",
+              "#a663ac",
+              "#148a53",
+              "#b34f60",
+              "#0e919c"
+            ],
+            "dark": [
+              "#75b4ff",
+              "#d8a942",
+              "#7260cb",
+              "#a7bd58",
+              "#cc87d2",
+              "#63c98e",
+              "#f78d9b",
+              "#05cbc6"
+            ]
+          },
+          "style": {
+            "panels": "rail"
+          }
+        }
+      }
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "pulse-kpis"
+          }
+        ]
+      },
+      "left": {
+        "hidden": false,
+        "width": "290px",
+        "title": "Valdymas",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "pulse-controls"
+          }
+        ]
+      },
+      "right": {
+        "hidden": false,
+        "width": "440px",
+        "title": "Analitika",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "pulse-analysis"
+          }
+        ]
+      },
+      "footer": {
+        "hidden": false,
+        "height": "210px",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "pulse-records"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "pulse-home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "pulse-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "elementStyles": [
+      {
+        "id": "hide-app-subtitle",
+        "selector": "#app-subtitle",
+        "declarations": {
+          "display": "none"
+        }
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "disable-map-popups",
+        "label": "Žemėlapis be iškylančių langų",
+        "bundlePath": "./runtime/behaviors/disable-map-popups-ef98e05c7d3bc909.js",
+        "sourceSha256": "ef98e05c7d3bc909c3d7023c6ae8d268ae22854cc9a6dd75f6c7ad1d47c46ba5",
+        "modulePaths": [],
+        "config": {},
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-03T13:25:42.402Z"
+      },
+      {
+        "id": "vilnius-pulse",
+        "label": "Vilniaus statybos, palyginimas ir projekto istorija",
+        "bundlePath": "./runtime/behaviors/vilnius-pulse-91afabe96adc2f3c.js",
+        "sourceSha256": "91afabe96adc2f3c1355d68076ffeeb429358fde197cee3a4cecc3bc459a139c",
+        "modulePaths": [
+          "esri/geometry/operators/intersectsOperator",
+          "esri/geometry/operators/unionOperator"
+        ],
+        "config": {},
+        "mounts": [
+          "pulse-controls",
+          "pulse-kpis",
+          "pulse-analysis",
+          "pulse-records"
+        ],
+        "ownedLayerIds": [
+          "pulse-sites"
+        ],
+        "interactions": [
+          {
+            "id": "pulse-site-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "pulse-sites"
+            },
+            "actionId": "pulse-open-feature"
+          },
+          {
+            "id": "pulse-district-click",
+            "trigger": {
+              "type": "map-click"
+            },
+            "actionId": "pulse-map-district"
+          }
+        ],
+        "installedAt": "2026-12-03T13:43:41.472Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "764576f3-c059-4467-b95b-c3a09fa93e53",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://hb.maps.arcgis.com",
+      "mapId": "output-2b422d3e-eac7-4a60-9cce-5ade57cf3522",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-03T12:31:05.856Z",
+      "sourceItem": {
+        "itemId": "8c38cd08d8464f50beb82dbd8d114c38",
+        "portalUrl": "https://hb.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 8c38cd08d8464f50beb82dbd8d114c38 at https://hb.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}
