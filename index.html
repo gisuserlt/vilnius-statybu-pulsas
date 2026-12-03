@@ -19,9 +19,9 @@
   --calcite-color-brand-hover: #0456ba;
   --calcite-color-brand-press: #034aa0;
   --calcite-color-text-inverse: #f8fbfe;
-  --app-chrome: #121823;
-  --app-chrome-text: #e3e8ee;
-  --app-chrome-accent: #75b4ff;
+  --app-chrome: #296073;
+  --app-chrome-text: #f8fbfe;
+  --app-chrome-accent: #f8fbfe;
   --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
   --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
   --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
@@ -48,31 +48,23 @@
   --calcite-color-text-1: #e3e8ee;
   --calcite-color-text-2: #939ca9;
   --calcite-color-border-1: #2d3645;
-  --calcite-color-brand: #75b4ff;
-  --calcite-color-brand-hover: #86bdff;
+  --calcite-color-brand: #3596b5;
+  --calcite-color-brand-hover: #53a6c0;
   --calcite-color-brand-press: #96c6ff;
   --calcite-color-text-inverse: #0b1220;
-  --app-chrome: #0040bb;
+  --app-chrome: #296073;
   --app-chrome-text: #f8fbfe;
+  --app-chrome-accent: #f8fbfe;
   --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
   --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
   --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
   --calcite-color-border-3: color-mix(in srgb, var(--calcite-color-border-1) 50%, var(--calcite-color-foreground-1));
   --calcite-color-border-input: color-mix(in srgb, var(--calcite-color-border-1) 60%, var(--calcite-color-text-1));
-  --app-chrome-accent: var(--app-chrome-text);
   --app-chrome-muted: color-mix(in srgb, var(--app-chrome-text) 76%, var(--app-chrome));
   --app-chrome-border: color-mix(in srgb, var(--app-chrome-text) 24%, var(--app-chrome));
   --app-chrome-block: transparent;
   --app-header-figure: var(--app-chrome-accent);
   --app-header-link: var(--app-chrome-text);
-  --app-series-1: #75b4ff;
-  --app-series-2: #d8a942;
-  --app-series-3: #7260cb;
-  --app-series-4: #a7bd58;
-  --app-series-5: #cc87d2;
-  --app-series-6: #63c98e;
-  --app-series-7: #f78d9b;
-  --app-series-8: #05cbc6;
 }
 :root[data-design] {
   --app-font: "Segoe UI", "Helvetica Neue", Arial, "Microsoft YaHei", "PingFang SC", sans-serif;
@@ -116,6 +108,23 @@
     <style id="app-element-styles">
 #app-subtitle {
   display: none !important;
+}
+#app-mount-pulse-controls #pulse-tab-statybos[appearance="solid"], #app-mount-pulse-controls #pulse-tab-comparison[appearance="solid"], #app-mount-pulse-controls #pulse-tab-history[appearance="solid"] {
+  --calcite-color-brand: #3596b5 !important;
+}
+#pulse-load {
+  --calcite-color-brand: #adc5cf !important;
+  --calcite-color-brand-hover: #b9ced6 !important;
+}
+#app-region-left calcite-button, #app-region-right calcite-button, #app-region-header calcite-button, #app-region-footer calcite-button {
+  --calcite-color-brand-hover: color-mix(in srgb, var(--calcite-color-brand) 85%, white 15%) !important;
+  --calcite-color-foreground-2: color-mix(in srgb, var(--calcite-color-foreground-1) 90%, white 10%) !important;
+}
+#app-mount-pulse-controls #pulse-tab-statybos, #app-mount-pulse-controls #pulse-tab-comparison, #app-mount-pulse-controls #pulse-tab-history {
+  --calcite-color-brand: #3596b5 !important;
+}
+#pulse-reset {
+  --calcite-color-brand: #3596b5 !important;
 }
     </style>
   </head>

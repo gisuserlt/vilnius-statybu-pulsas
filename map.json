@@ -12,17 +12,17 @@
             "symbol": {
               "type": "esriSFS",
               "color": [
-                0,
-                0,
-                0,
-                0
+                41,
+                96,
+                115,
+                20
               ],
               "outline": {
                 "type": "esriSLS",
                 "color": [
-                  140,
-                  159,
-                  193,
+                  173,
+                  197,
+                  207,
                   255
                 ],
                 "width": 1.2,
@@ -69,25 +69,25 @@
               "symbol": {
                 "type": "esriSMS",
                 "color": [
-                  165,
-                  58,
-                  126,
+                  53,
+                  150,
+                  181,
                   255
                 ],
                 "angle": 0,
                 "xoffset": 0,
                 "yoffset": 0,
-                "size": 4,
+                "size": 6,
                 "style": "esriSMSCircle",
                 "outline": {
                   "type": "esriSLS",
                   "color": [
-                    0,
-                    0,
-                    0,
+                    173,
+                    197,
+                    207,
                     255
                   ],
-                  "width": 0.7,
+                  "width": 0.6,
                   "style": "esriSLSSolid"
                 }
               }
@@ -123,7 +123,37 @@
               "timeStyle": "short"
             }
           }
-        ]
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSMS",
+              "color": [
+                53,
+                150,
+                181,
+                255
+              ],
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "size": 6,
+              "style": "esriSMSCircle",
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  173,
+                  197,
+                  207,
+                  255
+                ],
+                "width": 0.6,
+                "style": "esriSLSSolid"
+              }
+            }
+          }
+        }
       },
       "popupInfo": {
         "popupElements": [

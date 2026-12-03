@@ -100,6 +100,20 @@
             "panels": "rail"
           }
         }
+      },
+      "overrides": {
+        "light": {
+          "chrome": "#296073",
+          "chromeText": "#f8fbfe",
+          "chromeAccent": "#f8fbfe"
+        },
+        "dark": {
+          "accent": "#3596b5",
+          "accentHover": "#53a6c0",
+          "chrome": "#296073",
+          "chromeText": "#f8fbfe",
+          "chromeAccent": "#f8fbfe"
+        }
       }
     },
     "layout": {
@@ -134,14 +148,7 @@
           {
             "type": "customMount",
             "id": "pulse-analysis"
-          }
-        ]
-      },
-      "footer": {
-        "hidden": false,
-        "height": "210px",
-        "collapsed": false,
-        "blocks": [
+          },
           {
             "type": "customMount",
             "id": "pulse-records"
@@ -184,6 +191,43 @@
         "declarations": {
           "display": "none"
         }
+      },
+      {
+        "id": "selected-navigation-buttons",
+        "selector": "#app-mount-pulse-controls #pulse-tab-statybos[appearance=\"solid\"], #app-mount-pulse-controls #pulse-tab-comparison[appearance=\"solid\"], #app-mount-pulse-controls #pulse-tab-history[appearance=\"solid\"]",
+        "declarations": {
+          "--calcite-color-brand": "#3596b5"
+        }
+      },
+      {
+        "id": "load-button-color",
+        "selector": "#pulse-load",
+        "declarations": {
+          "--calcite-color-brand": "#adc5cf",
+          "--calcite-color-brand-hover": "#b9ced6"
+        }
+      },
+      {
+        "id": "all-buttons-hover-colors",
+        "selector": "#app-region-left calcite-button, #app-region-right calcite-button, #app-region-header calcite-button, #app-region-footer calcite-button",
+        "declarations": {
+          "--calcite-color-brand-hover": "color-mix(in srgb, var(--calcite-color-brand) 85%, white 15%)",
+          "--calcite-color-foreground-2": "color-mix(in srgb, var(--calcite-color-foreground-1) 90%, white 10%)"
+        }
+      },
+      {
+        "id": "navigation-button-matching-colors",
+        "selector": "#app-mount-pulse-controls #pulse-tab-statybos, #app-mount-pulse-controls #pulse-tab-comparison, #app-mount-pulse-controls #pulse-tab-history",
+        "declarations": {
+          "--calcite-color-brand": "#3596b5"
+        }
+      },
+      {
+        "id": "reset-button-color",
+        "selector": "#pulse-reset",
+        "declarations": {
+          "--calcite-color-brand": "#3596b5"
+        }
       }
     ],
     "behaviors": [
@@ -202,8 +246,8 @@
       {
         "id": "vilnius-pulse",
         "label": "Vilniaus statybos, palyginimas ir projekto istorija",
-        "bundlePath": "./runtime/behaviors/vilnius-pulse-91afabe96adc2f3c.js",
-        "sourceSha256": "91afabe96adc2f3c1355d68076ffeeb429358fde197cee3a4cecc3bc459a139c",
+        "bundlePath": "./runtime/behaviors/vilnius-pulse-b13cdedbde82cdc2.js",
+        "sourceSha256": "b13cdedbde82cdc2bb337be72671465626d2452f1f10cc89210f78a7ebca6062",
         "modulePaths": [
           "esri/geometry/operators/intersectsOperator",
           "esri/geometry/operators/unionOperator"
@@ -235,7 +279,7 @@
             "actionId": "pulse-map-district"
           }
         ],
-        "installedAt": "2026-12-03T13:43:41.472Z"
+        "installedAt": "2026-12-03T15:13:51.325Z"
       }
     ]
   },
