@@ -3,8 +3,8 @@
   "kind": "app",
   "generatedAt": "2026-12-03T11:08:25.593Z",
   "item": {
-    "title": "Vilnius • Statybų pulsas",
-    "subtitle": "2015–2026 · Statybos, seniūnijų palyginimas ir projektų dokumentai"
+    "title": "Statybų pulsas",
+    "subtitle": "Vilnius"
   },
   "map": {
     "type": "webmap",
@@ -189,7 +189,7 @@
         "id": "hide-app-subtitle",
         "selector": "#app-subtitle",
         "declarations": {
-          "display": "none"
+          "display": "block"
         }
       },
       {
@@ -228,6 +228,14 @@
         "declarations": {
           "--calcite-color-brand": "#3596b5"
         }
+      },
+      {
+        "id": "banner-title-size",
+        "selector": "#app-title",
+        "declarations": {
+          "font-size": "28px",
+          "line-height": "1.2"
+        }
       }
     ],
     "behaviors": [
@@ -246,8 +254,8 @@
       {
         "id": "vilnius-pulse",
         "label": "Vilniaus statybos, palyginimas ir projekto istorija",
-        "bundlePath": "./runtime/behaviors/vilnius-pulse-eaf1f171db27a1a2.js",
-        "sourceSha256": "eaf1f171db27a1a26fa7875bc0286bd60f95873b0684111ed10e05f335348dbd",
+        "bundlePath": "./runtime/behaviors/vilnius-pulse-bdc89a055eca6f52.js",
+        "sourceSha256": "bdc89a055eca6f528ff6681ffa51f71e59454009a4180fcb7fcd26a451b9b358",
         "modulePaths": [
           "esri/Graphic",
           "esri/geometry/operators/intersectsOperator",
@@ -280,7 +288,7 @@
             "actionId": "pulse-map-district"
           }
         ],
-        "installedAt": "2026-12-03T17:49:46.023Z"
+        "installedAt": "2026-12-04T05:56:31.471Z"
       }
     ]
   },

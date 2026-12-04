@@ -2,7 +2,7 @@
   "kind": "arcgis-nova-deployable-app",
   "version": "0.1",
   "generatedAt": "2026-12-03T12:31:05.856Z",
-  "title": "Vilnius • Statybų pulsas",
+  "title": "Statybų pulsas",
   "authMode": "public",
   "entry": "index.html",
   "sourceAppPath": "outputs/apps/2026-12-03T11-08-25-764576f3-c059-4467-b95b-c3a09fa93e53/index.html",
